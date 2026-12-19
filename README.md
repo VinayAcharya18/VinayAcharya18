@@ -2,11 +2,7 @@
 
 ## What I do
 
-I build CI/CD pipelines and automate cloud infrastructure on Azure and AWS.
-
-At Unnanu AI Technologies, I configured YAML pipelines in Azure DevOps, provisioned infrastructure with Terraform, and built Azure Monitor dashboards to help the team investigate deployment failures.
-
-My AWS projects focus on deploying containerized applications to Amazon EKS and using generative AI to summarize cloud security events.
+I’m a DevOps engineer working with Azure and AWS. I build CI/CD pipelines, provision infrastructure with Terraform, and deploy containerized applications to Kubernetes.
 
 ## DevOps work
 
