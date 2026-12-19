@@ -2,7 +2,11 @@
 
 ## What I do
 
-I automate builds and deployments on Azure and AWS. At Unnanu AI Technologies, I worked on Azure DevOps YAML pipelines, Terraform provisioning and Azure Monitor dashboards. I enjoy tracing a failed deployment back to the setting that caused it.
+I build CI/CD pipelines and automate cloud infrastructure on Azure and AWS.
+
+At Unnanu AI Technologies, I configured YAML pipelines in Azure DevOps, provisioned infrastructure with Terraform, and built Azure Monitor dashboards to help the team investigate deployment failures.
+
+My AWS projects focus on deploying containerized applications to Amazon EKS and using generative AI to summarize cloud security events.
 
 ## DevOps work
 
