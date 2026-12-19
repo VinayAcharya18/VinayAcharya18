@@ -44,7 +44,8 @@ I provisioned the network and EKS cluster with Terraform and automated applicati
 
 ## Stack
 
-<img src="https://skillicons.dev/icons?i=aws,azure,linux,git,githubactions,jenkins,docker,kubernetes,terraform,ansible,prometheus,grafana,python,bash,c,postgres&amp;perline=8" alt="AWS, Azure, Linux, Git, GitHub Actions, Jenkins, Docker, Kubernetes, Terraform, Ansible, Prometheus, Grafana, Python, Bash, C and PostgreSQL" />
+<img src="https://skillicons.dev/icons?i=aws,azure,linux,git,githubactions,jenkins,docker,kubernetes,terraform,ansible,prometheus,grafana,python,bash&amp;perline=14" alt="AWS, Azure, Linux, Git, GitHub Actions, Jenkins, Docker, Kubernetes, Terraform, Ansible, Prometheus, Grafana, Python and Bash" /><br>
+<img src="https://skillicons.dev/icons?i=c,postgres" alt="C and PostgreSQL" />
 
 ## Reach me
 
