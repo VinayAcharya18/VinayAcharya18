@@ -58,3 +58,6 @@ Open to DevOps, cloud infrastructure and site reliability engineering roles.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kandalavinayacharya/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=flat&logo=vercel&logoColor=white)](https://vinay-portfolio-indol.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:vinayacharyakandala@gmail.com)
+
+[vinayacharyakandala@gmail.com](mailto:vinayacharyakandala@gmail.com)
