@@ -42,12 +42,6 @@ I provisioned the network and EKS cluster with Terraform and automated applicati
 
 [Taxi booking CI/CD](https://github.com/VinayAcharya18/cicd-taxiapp) (Jenkins, Maven and Docker) · [Java deployment automation](https://github.com/VinayAcharya18/myownciproject) (Jenkins and Ansible) · [Portfolio](https://github.com/VinayAcharya18/vinay-portfolio) (TypeScript)
 
-## Education and training
-
-B.Tech in Electronics and Communication Engineering, CMR College of Engineering and Technology
-
-AWS Academy — Cloud Foundations and Cloud Architecting
-
 ## Stack
 
 <img src="https://skillicons.dev/icons?i=aws,azure,linux,git,githubactions,jenkins,docker,kubernetes,terraform,ansible,prometheus,grafana,python,bash&amp;perline=14" alt="AWS, Azure, Linux, Git, GitHub Actions, Jenkins, Docker, Kubernetes, Terraform, Ansible, Prometheus, Grafana, Python and Bash" />
